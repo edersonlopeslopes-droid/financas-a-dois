@@ -1,0 +1,10 @@
+{
+  "name": "financas-a-dois",
+  "private": true,
+  "type": "module",
+  "description": "Controle financeiro mensal compartilhado para duas pessoas (GitHub Pages + Supabase).",
+  "scripts": {
+    "test": "node --test tests/finance.test.mjs",
+    "start": "python3 -m http.server 8080"
+  }
+}
